@@ -1,0 +1,16 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "运行桌面日历",
+			"type": "shell",
+			"command": "\"D:/1learning/3--Projects/Desktop calendar/.venv/Scripts/python.exe\"",
+			"args": [
+				"main.py"
+			],
+			"group": "build",
+			"isBackground": true,
+			"problemMatcher": []
+		}
+	]
+}
